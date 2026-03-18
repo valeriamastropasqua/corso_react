@@ -1,0 +1,16 @@
+/* Rimuove il blu/viola dai link */
+
+a {
+    color: #7da2ff;
+    /* colore personalizzato */
+    text-decoration: none;
+}
+
+a:visited {
+    color: #7da2ff;
+    /* stesso colore! così non diventa viola */
+}
+
+a:hover {
+    color: #284696;
+}

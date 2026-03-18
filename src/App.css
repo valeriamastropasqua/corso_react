@@ -1,0 +1,135 @@
+body {
+    background-color: #9ea4d3;
+    margin: 0;
+    padding: 0;
+    color: #5076b2;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* NAVBAR */
+
+ul {
+    display: flex;
+    gap: 20px;
+    padding: 20px 40px;
+    list-style: none;
+}
+
+ul a {
+    color: #2347b5;
+    text-decoration: none;
+}
+
+ul a:hover {
+    color: #1548d6;
+}
+
+
+/* TITOLI */
+
+.page-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+
+/* GRID */
+
+.grid-cols-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+    padding: 0 40px;
+}
+
+
+/* CARD */
+
+.card {
+    background-color: #5767b6;
+    padding: 16px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(210, 152, 152, 0.5);
+    transition: 0.25s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(228, 217, 217, 0.7);
+}
+
+.card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card-title {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.card-text {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+
+/* STATO VISITATA / NON VISITATA */
+
+.status-visited {
+    color: #4cff4c;
+    font-weight: bold;
+    margin-top: 6px;
+}
+
+.status-not-visited {
+    color: #ff4747;
+    font-weight: bold;
+    margin-top: 6px;
+}
+
+
+/* DETTAGLIO */
+
+.detail-container {
+    padding: 40px;
+}
+
+.detail-title {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.detail-img {
+    width: 700px;
+    max-width: 100%;
+    border-radius: 12px;
+    margin-top: 20px;
+    box-shadow: 0 6px 14px rgba(222, 221, 226, 0.5);
+}
+
+
+/* Rimuove il blu/viola dai link */
+
+a {
+    color: #fafcff;
+    /* colore personalizzato */
+    text-decoration: none;
+}
+
+a:visited {
+    color: #f7f9ff;
+    /* stesso colore! così non diventa viola */
+}
+
+a:hover {
+    color: #e1e3e8;
+}
